@@ -1,5 +1,8 @@
 # Juniper Switch Docu-Crawler
 
+> [!WARNING]
+> **Archived / Superseded:** This repository has been archived and replaced by **[net-docu-crawler](https://github.com/leifdavisson/net-docu-crawler)**, which provides full Juniper Junos (EX, QFX, MX, SRX — ELS & pre-ELS) support alongside 11 other network operating systems, cross-vendor topology stitching, trunk VLAN auditing, and migration blueprints.
+
 <p align="center">
   <img src="docs/images/banner.png" alt="Juniper Switch Docu-Crawler Banner" width="100%" max-width="800px" style="border-radius: 8px;" />
 </p>
